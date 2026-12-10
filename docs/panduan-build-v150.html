@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="id" class="bg-zinc-50">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panduan Build & Install v1.5.0 — Intelligent Phishing & Scam Detection System</title>
+
+<body class="text-zinc-900">
+<main class="mx-auto max-w-5xl px-6 py-10 space-y-10">
+
+  <header class="border-b border-zinc-200 pb-6">
+    <p class="text-xs uppercase tracking-widest text-zinc-500">Panduan Build · v1.5.0 · 10 Desember 2026</p>
+    <h1 class="mt-2 text-4xl font-semibold tracking-tight">Panduan Build &amp; Install v1.5.0</h1>
+    <p class="mt-3 text-lg text-zinc-600 max-w-2xl">Intelligent Phishing &amp; Scam Detection System — dari download zip sampai APK jalan di HP, mode Offline dan Cloud. Backend laptop sudah bukan syarat jalan.</p>
+  </header>
+
+  <section class="rounded-xl bg-white border border-zinc-200 p-6 shadow-sm">
+    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500">TL;DR</h2>
+    <ul class="mt-3 space-y-2 text-zinc-800">
+      <li class="flex gap-3"><span class="text-emerald-600">✓</span><span><strong>Zip baru cuma 7,1 MB, 117 file.</strong> Kalau zip kamu 400 MB, itu karena kebawa <code>build/</code> dan <code>.venv/</code> — bersihin dulu, jangan dikirim.</span></li>
+      <li class="flex gap-3"><span class="text-emerald-600">✓</span><span><strong>App jalan tanpa backend laptop.</strong> Default-nya Offline penuh pakai model v3 di HP. Cloud via Render itu opsi online-nya.</span></li>
+      <li class="flex gap-3"><span class="text-emerald-600">✓</span><span><strong>Urutan wajib:</strong> backup folder lama → extract fresh → <code>flutter clean</code> → <code>flutter pub get</code> → <code>flutter analyze</code> 0 error → <code>flutter run</code> → baru <code>flutter build apk --release</code>.</span></li>
+      <li class="flex gap-3"><span class="text-amber-600">!</span><span>Jangan timpa folder lama mentah-mentah. File lama yang sudah tidak ada di v1.5.0 tidak akan terhapus kalau cuma di-overwrite.</span></li>
+    </ul>
+  </section>
+
+  <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Zip v1.5.0</p>
+      <p class="mt-1 text-3xl font-semibold tabular-nums">7,1 MB</p>
+      <p class="text-xs text-zinc-500 mt-1">117 file, unzip -t OK</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Model URL v3</p>
+      <p class="mt-1 text-3xl font-semibold tabular-nums">0,990</p>
+      <p class="text-xs text-zinc-500 mt-1">Akurasi, RandomForest</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Model Pesan v3</p>
+      <p class="mt-1 text-3xl font-semibold tabular-nums">0,9625</p>
+      <p class="text-xs text-zinc-500 mt-1">Akurasi, 2.662 pesan</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Timeout server</p>
+      <p class="mt-1 text-3xl font-semibold tabular-nums">5 dtk</p>
+      <p class="text-xs text-zinc-500 mt-1">Lalu fallback offline</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Kenapa zip kamu bisa 400 MB?</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Folder</th>
+            <th class="px-4 py-2 font-medium">Ukuran wajar</th>
+            <th class="px-4 py-2 font-medium">Isinya</th>
+            <th class="px-4 py-2 font-medium">Dikirim?</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr><td class="px-4 py-3 font-medium">mobile/ — total</td><td class="px-4 py-3">1,22 GB di laptop kamu</td><td class="px-4 py-3 text-zinc-600">build/ + android/.gradle + .dart_tool</td><td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-rose-50 px-2 py-1 text-xs font-medium text-rose-700">Bersihin dulu</span></td></tr>
+          <tr><td class="px-4 py-3 font-medium">mobile/build/</td><td class="px-4 py-3">600–800 MB</td><td class="px-4 py-3 text-zinc-600">Hasil flutter run / build</td><td class="px-4 py-3">Tidak</td></tr>
+          <tr><td class="px-4 py-3 font-medium">mobile/android/.gradle/</td><td class="px-4 py-3">300–400 MB</td><td class="px-4 py-3 text-zinc-600">Cache Gradle</td><td class="px-4 py-3">Tidak</td></tr>
+          <tr><td class="px-4 py-3 font-medium">backend/ — total</td><td class="px-4 py-3">399 MB di laptop kamu</td><td class="px-4 py-3 text-zinc-600">.venv/ + __pycache__</td><td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-rose-50 px-2 py-1 text-xs font-medium text-rose-700">Bersihin dulu</span></td></tr>
+          <tr><td class="px-4 py-3 font-medium">backend/.venv/</td><td class="px-4 py-3">~399 MB</td><td class="px-4 py-3 text-zinc-600">numpy, pandas, scikit-learn, dll</td><td class="px-4 py-3">Tidak — install ulang via requirements.txt</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Kode asli mobile/</td><td class="px-4 py-3">20–30 MB</td><td class="px-4 py-3 text-zinc-600">lib/, assets/models/, android/ tanpa .gradle</td><td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-emerald-50 px-2 py-1 text-xs font-medium text-emerald-700">Ya</span></td></tr>
+          <tr><td class="px-4 py-3 font-medium">Kode asli backend/</td><td class="px-4 py-3">2–3 MB</td><td class="px-4 py-3 text-zinc-600">app.py, feature_extractor.py, requirements.txt</td><td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-emerald-50 px-2 py-1 text-xs font-medium text-emerald-700">Ya</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 0 — Backup &amp; bersihin folder lama</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <p><strong>1. Backup dulu.</strong> Rename folder lamamu:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">C:\smart-fraud-detection
+→ C:\smart-fraud-detection-backup-2026-12-10</pre>
+      <p><strong>2. Bersihin folder lama sebelum di-zip ulang (kalau kamu mau kirim revisimu).</strong> Buka PowerShell di folder proyek:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">cd C:\smart-fraud-detection\mobile
+flutter clean
+Remove-Item -Recurse -Force .\android\.gradle
+Remove-Item -Recurse -Force .\android\app\build
+
+cd C:\smart-fraud-detection\backend
+Remove-Item -Recurse -Force .\.venv
+Get-ChildItem -Recurse -Directory -Filter __pycache__ | Remove-Item -Recurse -Force</pre>
+      <p class="text-zinc-600">Jangan hapus folder <code>mobile\android</code> itu sendiri, cuma <code>.gradle</code> dan <code>app\build</code> di dalamnya. Jangan hapus <code>mobile\lib</code>, <code>mobile\assets</code>, dan <code>mobile\pubspec.yaml</code>.</p>
+      <p><strong>3. Cek ukuran sebelum zip.</strong> Setelah dibersihin, <code>mobile/</code> harusnya tinggal 20–30 MB, <code>backend/</code> tinggal 2–3 MB, total proyek sekitar 7–10 MB.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 1 — Download &amp; extract zip v1.5.0</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <p>Download <strong>intelligent-phishing-scam-detection.zip — 7,1 MB, 117 file, v1.5.0</strong>, lalu extract ke <code>C:\</code>. Hasilnya <code>C:\intelligent-phishing-scam-detection</code>. Kalau mau namanya sama seperti dulu, rename jadi <code>C:\smart-fraud-detection</code>.</p>
+      <p class="text-zinc-600">Jangan extract langsung menimpa folder lama yang masih ada <code>build/</code> dan <code>.venv/</code>-nya. Extract fresh, itu yang paling aman.</p>
+      <p class="text-sm text-zinc-600">Isi penting di dalam zip: <code>mobile/lib/services/local_ml_service.dart</code> (model offline v3), <code>mobile/lib/services/prediction_service.dart</code> (server 5 detik → fallback lokal), <code>mobile/assets/models/url_model_v3.json</code> + <code>message_model_v3.json</code>, <code>docs/training-colab.ipynb</code>, <code>docs/cloud-deploy.md</code>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 2 — Pasang yang dibutuhin (sekali saja)</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <p>Kalau Python, Flutter, dan Android Studio sudah ada dari kemarin, lewati langkah ini.</p>
+      <ul class="list-disc pl-5 space-y-1 text-zinc-800">
+        <li><strong>Python 3.12</strong> dari python.org, centang Add to PATH. Jangan pakai build free-threaded 3.14t.</li>
+        <li><strong>Flutter SDK 3.x</strong> di <code>C:\src\flutter</code>, tambah <code>C:\src\flutter\bin</code> ke PATH.</li>
+        <li><strong>Android Studio</strong>, pasang Android SDK 37, lalu jalankan <code>flutter doctor --android-licenses</code> dan tekan y semua.</li>
+      </ul>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">python --version
+flutter doctor</pre>
+      <p class="text-zinc-600">Perhatian: plugin Share Intent butuh <code>compileSdk = 37</code> di <code>mobile\android\app\build.gradle.kts</code>. Kalau masih 36, ganti ke 37 dulu.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 3 — Siapin app Flutter</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">cd C:\smart-fraud-detection\mobile
+flutter clean
+flutter pub get
+flutter analyze</pre>
+      <p><code>flutter analyze</code> harus 0 error sebelum lanjut. Kalau ada error <code>_fillSharedText</code>, itu sudah diperbaiki di v1.3.1 — pastikan kamu pakai file <code>message_screen.dart</code> dari zip v1.5.0, bukan file lama.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 4 — Jalanin app (pilih 1 mode)</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <div class="rounded-lg border border-emerald-200 bg-emerald-50/50 p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-emerald-700">A. Offline — paling gampang</p>
+        <p class="mt-2 text-sm text-zinc-800">Tanpa backend, tanpa internet. Pakai model v3 di HP.</p>
+        <pre class="mt-3 bg-zinc-900 text-zinc-100 rounded-lg p-3 text-sm overflow-x-auto">flutter run -d 102562538U111667</pre>
+        <p class="mt-2 text-xs text-zinc-600">Badge: Offline — Model Lokal di HP</p>
+      </div>
+      <div class="rounded-lg border border-zinc-200 bg-white p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-zinc-700">B. Cloud — online utama</p>
+        <p class="mt-2 text-sm text-zinc-800">Backend di Render. Ganti nama app dengan punyamu.</p>
+        <pre class="mt-3 bg-zinc-900 text-zinc-100 rounded-lg p-3 text-sm overflow-x-auto">flutter run -d 102562538U111667 --dart-define=API_BASE_URL=https://&lt;nama-app&gt;.onrender.com</pre>
+        <p class="mt-2 text-xs text-zinc-600">Badge: Online — Server. Kalau Render tidur, otomatis fallback offline setelah 5 detik.</p>
+      </div>
+      <div class="rounded-lg border border-zinc-200 bg-white p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-zinc-700">C. Laptop — dev saja</p>
+        <p class="mt-2 text-sm text-zinc-800">Sudah tidak diprioritaskan. Hanya buat tes lokal.</p>
+        <pre class="mt-3 bg-zinc-900 text-zinc-100 rounded-lg p-3 text-sm overflow-x-auto">cd ..\backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+$env:PHISHING_LOAD_MODEL=1
+python -m uvicorn app:app --host 0.0.0.0 --port 8000</pre>
+        <p class="mt-2 text-xs text-zinc-600">Lalu di terminal Flutter: <code>flutter run --dart-define=API_BASE_URL=http://192.168.1.10:8000</code> — ganti IP dengan IP laptopmu. Cek <code>http://127.0.0.1:8000/health</code> harus <code>model_loaded: true</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 5 — Deploy cloud ke Render (sekali saja, opsional)</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <p>Detail lengkap ada di <code>docs/cloud-deploy.md</code> di dalam zip. Ringkasnya:</p>
+      <ol class="list-decimal pl-5 space-y-1 text-zinc-800">
+        <li>Buat Web Service baru di Render, hubungkan ke repo / upload folder <code>backend/</code>.</li>
+        <li>Build: <code>pip install -r requirements.txt</code></li>
+        <li>Start: <code>uvicorn app:app --host 0.0.0.0 --port $PORT</code></li>
+        <li>Environment: <code>PHISHING_LOAD_MODEL=1</code>, region Singapore.</li>
+        <li>Health check: <code>/health</code>. Buka <code>https://&lt;nama-app&gt;.onrender.com/health</code> di browser, harus status ok.</li>
+      </ol>
+      <p class="text-zinc-600">Catatan free tier Render: server tidur setelah 15 menit tidak dipakai, request pertama jadi lambat. App akan fallback ke offline setelah 5 detik, jadi tetap bisa dipakai.</p>
+      <p class="text-zinc-600">Patch server pesan v3 (backend v1.3.0, <code>server-message-v3-patch.zip</code> 21 KB) — pasang kalau kamu mau server <code>/predict/message</code> juga pakai model v3 yang sama dengan HP. Tes live-nya 25/25 lolos, dari 17/25 sebelumnya.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Langkah 6 — Build jadi APK</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3">
+      <p>Build hanya setelah <code>flutter run</code> sudah oke. Untuk mode offline, tidak perlu <code>--dart-define</code>:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">cd C:\smart-fraud-detection\mobile
+flutter build apk --release</pre>
+      <p>Hasilnya di:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">build\app\outputs\flutter-apk\app-release.apk</pre>
+      <p>Copy APK itu ke HP, buka di HP, izinkan Install unknown apps kalau diminta. Untuk mode cloud, build dengan <code>--dart-define=API_BASE_URL=https://&lt;nama-app&gt;.onrender.com</code> supaya URL cloud-nya nempel di APK.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Cek cepat setelah install</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Tes</th>
+            <th class="px-4 py-2 font-medium">Harapan</th>
+            <th class="px-4 py-2 font-medium">Badge</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr><td class="px-4 py-3 font-medium">google.com</td><td class="px-4 py-3">Aman, ~0,007</td><td class="px-4 py-3">Offline kalau tanpa server</td></tr>
+          <tr><td class="px-4 py-3 font-medium">slot-gacor-gampang-menang.xyz/daftar</td><td class="px-4 py-3">Berbahaya, ~0,994</td><td class="px-4 py-3">Offline / Online</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Pesan hadiah Rp25 juta + biaya admin</td><td class="px-4 py-3">Scam</td><td class="px-4 py-3">Offline / Online</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Pesan rapat Senin jam 9 ruang 301</td><td class="px-4 py-3">Aman</td><td class="px-4 py-3">Offline / Online</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Matikan backend + mode pesawat, cek lagi</td><td class="px-4 py-3">Tetap bisa deteksi, tidak loading selamanya</td><td class="px-4 py-3">Offline — Model Lokal di HP</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Troubleshooting</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Gejala</th>
+            <th class="px-4 py-2 font-medium">Penyebab paling mungkin</th>
+            <th class="px-4 py-2 font-medium">Perbaikan</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr><td class="px-4 py-3 font-medium">Plugin minta SDK 37, proyek masih 36</td><td class="px-4 py-3 text-zinc-600">receive_sharing_intent butuh compileSdk 37</td><td class="px-4 py-3">Install SDK 37 di Android Studio, ubah <code>compileSdk = 37</code> di <code>android/app/build.gradle.kts</code></td></tr>
+          <tr><td class="px-4 py-3 font-medium">Error <code>_fillSharedText</code> tidak ditemukan</td><td class="px-4 py-3 text-zinc-600">File message_screen.dart lama</td><td class="px-4 py-3">Pakai file dari zip v1.5.0, lalu <code>flutter clean</code></td></tr>
+          <tr><td class="px-4 py-3 font-medium">App loading terus</td><td class="px-4 py-3 text-zinc-600">Versi lama, timeout 30 detik tanpa fallback</td><td class="px-4 py-3">Pakai v1.5.0 — server 5 detik lalu fallback lokal otomatis</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Link judol terdeteksi Aman</td><td class="px-4 py-3 text-zinc-600">Model lama, tidak ada kata kunci judol</td><td class="px-4 py-3">Pakai model v3 — judol 15/15 Berbahaya di probe</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Link Google / Tokopedia Berbahaya</td><td class="px-4 py-3 text-zinc-600">Model v3 awal, fitur digit terlalu dominan</td><td class="px-4 py-3">Sudah diperbaiki di v1.5.0 final — trusted-domain + RF. Pastikan zip-nya 7,1 MB, bukan v3 awal.</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Backend /health model_loaded false</td><td class="px-4 py-3 text-zinc-600"><code>PHISHING_LOAD_MODEL</code> belum 1</td><td class="px-4 py-3">Jalankan dengan <code>$env:PHISHING_LOAD_MODEL=1</code> sebelum uvicorn</td></tr>
+          <tr><td class="px-4 py-3 font-medium">HP tidak bisa konek ke laptop</td><td class="px-4 py-3 text-zinc-600">Beda Wi-Fi, atau pakai localhost di HP</td><td class="px-4 py-3">HP dan laptop satu Wi-Fi, pakai IP LAN laptop, bukan localhost. Atau pakai mode Offline / Cloud saja.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="prose prose-zinc max-w-none">
+    <h2>Batasan yang jujur</h2>
+    <p>Model URL v3 masih buta terhadap phishing https di platform legit tanpa kata kunci — contoh <code>netflix-azerbaycan.vercel.app</code> tetap 0,084 Aman. Akurasi 0,990 / 0,9625 mengukur pola dataset ini, bukan dunia nyata. <code>flutter analyze</code> / <code>flutter run</code> / APK / deploy Render beneran harus dites di laptop — tidak ada Flutter SDK di VM tempat panduan ini dibuat.</p>
+  </section>
+
+  <footer class="pt-8 border-t border-zinc-200 text-xs text-zinc-500 flex justify-between">
+    <span>Panduan Build v1.5.0 · 10 Desember 2026 · Intelligent Phishing &amp; Scam Detection System</span>
+    <span class="no-print">Save as PDF · Cmd-P</span>
+  </footer>
+
+</main>
+</body>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root { color-scheme: light; }
+  html { background: #fafafa; color: #18181b; }
+  body { font-family: ui-sans-serif, -apple-system, system-ui, sans-serif; background: #fafafa; color: #18181b; }
+  @media print {
+    body { background: white; }
+    .no-print { display: none; }
+    section, li, .rounded-xl, .rounded-lg, .rounded-full,
+    [class*="bg-"], [class*="border"] {
+      break-inside: avoid-page;
+      page-break-inside: avoid;
+      orphans: 3;
+      widows: 3;
+    }
+  }
+</style>
+</html>

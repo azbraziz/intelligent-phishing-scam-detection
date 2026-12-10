@@ -1,0 +1,287 @@
+text,label,pattern,source
+"Tugas praktikum dikumpulkan hari Kamis sebelum jam 08.00, link pengumpulan ada di grup kelas",aman,kuliah,kurasi-sintetis-id
+"SELAMAT! Anda memenangkan hadiah Rp5.000.000 dari undian berhadiah, segera klaim dengan transfer biaya admin Rp150.000 ke rekening 1234567890",scam,hadiah-undian,kurasi-sintetis-id
+"Kata sandi akun Anda kedaluwarsa, segera ubah melalui tinyurl.com/aktivasi-akun sebelum akun terkunci",phishing,password-reset,kurasi-sintetis-id
+"Laporan sudah saya kirim ke email bapak, mohon dicek dan beri masukan",aman,kerja,kurasi-sintetis-id
+Wali murid dimohon hadir untuk pembagian rapor hari Sabtu jam 15.00,aman,sekolah-anak,kurasi-sintetis-id
+"Ini papa, tolong transfer Rp350.000 ke rekening 1234567890, papa sedang ada keperluan mendesak",scam,mama-pulsa,kurasi-sintetis-id
+"Saldo e-wallet Anda akan hangus, segera verifikasi akun di cimb-aman-login.top dengan memasukkan PIN Anda",phishing,ewallet,kurasi-sintetis-id
+Voucher potongan Rp50.000 untuk belanja di Supermarket Hemat Bandung,spam,voucher,kurasi-sintetis-id
+"Selamat! Anda mendapatkan bantuan tunai Rp2.500.000, hubungi 081356789012 untuk pencairan dana",scam,bansos,kurasi-sintetis-id
+"Akun e-wallet Anda dibatasi, klik tinyurl.com/verifikasi-akun untuk verifikasi dan masukkan kode OTP",phishing,ewallet,kurasi-sintetis-id
+"Untuk verifikasi pemenang hadiah Rp500.000, kirim kode OTP yang masuk ke HP Anda ke nomor ini",scam,verifikasi-hadiah,kurasi-sintetis-id
+"Selamat pagi, semoga harimu menyenangkan dan sehat selalu",aman,salam-keluarga,kurasi-sintetis-id
+"Token listrik gratis Rp500.000 untuk pelanggan setia, hubungi 081234567890 untuk klaim",scam,token-gratis,kurasi-sintetis-id
+"Kartu BPJS Anda akan dinonaktifkan, segera perbarui data di cimb-aman-login.top dengan memasukkan NIK dan kata sandi",phishing,bpjs,kurasi-sintetis-id
+"Undangan pernikahan Rina dan pasangan sudah dibagikan, acaranya di Bandung",aman,acara,kurasi-sintetis-id
+Diskon 25 persen jasa servis motor di Bengkel Cepat Bandung minggu ini,spam,bengkel,kurasi-sintetis-id
+"Promo akhir tahun! Diskon 40 persen semua produk di Toko Maju, Surabaya",spam,promo-toko,kurasi-sintetis-id
+"Donasi untuk korban bencana, transfer ke rekening 5566778899 atas nama yayasan kami, semoga berkah",scam,donasi-palsu,kurasi-sintetis-id
+Salon Cantik: potong rambut plus creambath hanya 75 ribu minggu ini,spam,salon,kurasi-sintetis-id
+"Jadwal kontrol ke dokter hari Kamis jam 09.00, jangan sampai lupa",aman,kesehatan,kurasi-sintetis-id
+"Lowongan kerja luar negeri gaji Rp1.000.000, berangkat minggu depan, bayar biaya proses Rp500.000 sekarang",scam,lowongan,kurasi-sintetis-id
+Promo tiket bioskop beli dua gratis satu hari Senin di Yogyakarta,spam,hiburan-promo,kurasi-sintetis-id
+Jangan lupa bawa laporan keuangan untuk rapat Sabtu pagi,aman,rapat-kerja,kurasi-sintetis-id
+Kopi susu gula aren promo beli satu gratis satu di Kedai Kopi Medan,spam,restoran,kurasi-sintetis-id
+"Belanja hemat di Supermarket Segar, beli dua gratis satu untuk semua produk sabun",spam,promo-toko,kurasi-sintetis-id
+"Aku beli beras dan minyak di pasar tadi pagi, harganya masih sama",aman,belanja,kurasi-sintetis-id
+"Peringatan! Akun BCA Anda terdeteksi login tidak dikenal, segera amankan akun di s.id/cek-hadiah sebelum diblokir",phishing,blokir-bank,kurasi-sintetis-id
+"Perawatan wajah promo akhir bulan di salon kami, booking sekarang",spam,salon,kurasi-sintetis-id
+"Tagihan internet Anda menunggak, klik tinyurl.com/verifikasi-akun untuk membayar dan memasukkan data kartu Anda",phishing,tagihan,kurasi-sintetis-id
+"Tagihan listrik Anda belum dibayar Rp250.000, segera bayar melalui mandiri-login-aman.top agar tidak diputus",phishing,tagihan,kurasi-sintetis-id
+"Ikut grup investasi VIP, modal Rp250.000 dapat Rp500.000 dalam 3 hari, hubungi admin 085678901234",scam,investasi,kurasi-sintetis-id
+"Restoran Sederhana buka cabang baru di Bandung, ada promo beli satu gratis satu minggu ini",spam,restoran,kurasi-sintetis-id
+Tolong ingatkan aku besok Jumat jam 09.00 ada janji dengan dokter,aman,janji,kurasi-sintetis-id
+"Jangan lupa bawa payung, hujan di Jakarta dari pagi",aman,cuaca,kurasi-sintetis-id
+Latihan futsal hari Kamis jam 10.00 di lapangan dekat kampus,aman,olahraga,kurasi-sintetis-id
+"Dapatkan pulsa gratis Rp50.000.000 dengan cara kirim SMS ke nomor ini, berlaku hari ini saja",scam,pulsa-gratis,kurasi-sintetis-id
+"Ayah dan ibu baik-baik saja di rumah, jangan khawatir, kabari kalau sudah sampai",aman,keluarga,kurasi-sintetis-id
+Wali murid dimohon hadir untuk pembagian rapor hari Sabtu jam 19.00,aman,sekolah-anak,kurasi-sintetis-id
+"Segera verifikasi rekening Mandiri Anda di bit.ly/update-data, jika tidak akun akan ditutup hari ini",phishing,blokir-bank,kurasi-sintetis-id
+Login ke akun Mandiri Anda di bca-verifikasi-aman.xyz untuk menerima dana Rp250.000 yang masuk,phishing,login-palsu,kurasi-sintetis-id
+"Butuh uang tambahan? Kerja online 2 jam sehari gaji Rp1.000.000, hubungi 081234567890 sekarang",scam,kerja-paruh,kurasi-sintetis-id
+"Kuota internet gratis 50 GB untuk semua pengguna, klaim sekarang dengan menghubungi 087812345678",scam,kuota-gratis,kurasi-sintetis-id
+"Paket liburan ke Bandung tiga hari dua malam, harga sudah termasuk hotel dan makan",spam,travel,kurasi-sintetis-id
+Voucher potongan Rp50.000 untuk belanja di Supermarket Hemat Surabaya,spam,voucher,kurasi-sintetis-id
+"Selamat Rabu, semoga harimu menyenangkan, Agus",aman,salam-nama,kurasi-sintetis-id
+"Pesanan Anda di toko online dibatalkan, segera login kembali di cimb-aman-login.top untuk mengaktifkan akun",phishing,ecommerce,kurasi-sintetis-id
+"Verifikasi data BPJS Anda di bit.ly/update-data, jika tidak layanan kesehatan Anda akan dihentikan",phishing,bpjs,kurasi-sintetis-id
+"Halo Rina, besok kita kumpul di rumah ibu jam 09.00 ya, jangan lupa bawa buah",aman,salam-keluarga,kurasi-sintetis-id
+"Perbarui data nasabah BCA Anda melalui bit.ly/klaim-hadiah, batas waktu hari ini",phishing,update-data,kurasi-sintetis-id
+"Beli dua botol madu gratis satu di toko herbal kami, Medan",spam,obat-herbal,kurasi-sintetis-id
+"Donasi untuk korban bencana, transfer ke rekening 0987654321 atas nama yayasan kami, semoga berkah",scam,donasi-palsu,kurasi-sintetis-id
+"Tolong jemput aku di bandara jam 08.00 nanti, terima kasih",aman,transport,kurasi-sintetis-id
+"Investasi crypto profit 30 persen per hari, modal kecil untung besar, daftar sekarang di 081234567890",scam,investasi,kurasi-sintetis-id
+"Untuk pencairan cashback Rp50.000.000, mohon kirim foto KTP dan nomor rekening ke nomor ini",scam,cek-rekening,kurasi-sintetis-id
+"Promo paket keluarga di restoran kami, Surabaya, makan berempat bayar bertiga",spam,restoran,kurasi-sintetis-id
+"Halo tim, rapat besok Selasa jam 09.00 di ruang 301, mohon hadir tepat waktu",aman,rapat-kerja,kurasi-sintetis-id
+"Voucher belanja Rp50.000 untuk pelanggan setia kami, tukar di kasir dengan menunjukkan pesan ini",spam,voucher,kurasi-sintetis-id
+Diskon 25 persen jasa servis motor di Bengkel Cepat Yogyakarta minggu ini,spam,bengkel,kurasi-sintetis-id
+"Dana pinjaman Rp10.000.000 siap cair hari ini juga, tanpa survey, hubungi 089512345678 segera",scam,pinjaman,kurasi-sintetis-id
+"Bantu anak yatim dengan donasi Rp500.000, kirim ke rekening 5566778899, terima kasih orang baik",scam,donasi-palsu,kurasi-sintetis-id
+Besok Rabu kita berangkat jam 19.00 dari rumah ya,aman,janji,kurasi-sintetis-id
+"Tolong belikan obat di apotek kalau lewat, obatku sudah habis",aman,belanja,kurasi-sintetis-id
+"Halo tim, rapat besok Sabtu jam 08.00 di ruang 301, mohon hadir tepat waktu",aman,rapat-kerja,kurasi-sintetis-id
+"Anda terpilih menerima laptop gratis, segera hubungi 087812345678 dan bayar biaya pengiriman Rp150.000",scam,hadiah-hp,kurasi-sintetis-id
+"Tiket pesawat promo ke Yogyakarta, pesan sekarang sebelum kehabisan",spam,travel,kurasi-sintetis-id
+"Anda mendapatkan hadiah mobil dari program undian resmi, segera hubungi 081234567890 dan bayar pajak hadiah Rp500.000",scam,hadiah-undian,kurasi-sintetis-id
+"Verifikasi PIN Danamon Anda di mandiri-login-aman.top, kegagalan verifikasi akan menutup rekening Anda",phishing,pin-bank,kurasi-sintetis-id
+"Akun belanja online Anda terdeteksi diretas, segera ganti kata sandi di tinyurl.com/aktivasi-akun",phishing,ecommerce,kurasi-sintetis-id
+"Rekening Anda terpilih mendapatkan cashback Rp25.000.000, kirim nomor rekening dan PIN Anda ke 081356789012",scam,cek-rekening,kurasi-sintetis-id
+"Jadwal ujian sudah keluar, silakan cek di papan pengumuman kampus",aman,kuliah,kurasi-sintetis-id
+"Jangan lupa bawa payung, hujan di Bandung dari pagi",aman,cuaca,kurasi-sintetis-id
+"Beli 1 gratis 1 di Cafe Senja Bandung, berlaku sampai akhir bulan",spam,restoran,kurasi-sintetis-id
+"Jadwal kontrol ke dokter hari Kamis jam 15.00, jangan sampai lupa",aman,kesehatan,kurasi-sintetis-id
+"Link drive untuk tugas kelompok sudah aku bagikan di grup, silakan dicek",aman,link-aman,kurasi-sintetis-id
+"Anda terdaftar sebagai penerima bantuan sosial Rp50.000.000, segera klaim dengan kirim KTP dan nomor rekening ke 081234567890",scam,bansos,kurasi-sintetis-id
+"Anak-anak libur sekolah hari Jumat, jangan lupa siapkan bekal",aman,sekolah-anak,kurasi-sintetis-id
+"Anda terpilih menerima laptop gratis, segera hubungi 081234567890 dan bayar biaya pengiriman Rp150.000",scam,hadiah-hp,kurasi-sintetis-id
+"Menu baru! Ayam geprek level pedas, datang dan coba di restoran kami",spam,restoran,kurasi-sintetis-id
+"Butuh dana cepat? Pinjaman tanpa ribet, tanpa jaminan, limit hingga Rp2.500.000, hubungi 085678901234",scam,pinjaman,kurasi-sintetis-id
+"Pembayaran iuran RT bulan ini bisa transfer ke bendahara, terima kasih",aman,transfer-aman,kurasi-sintetis-id
+Potong rambut gratis keramas di Salon Indah Medan hari Kamis,spam,salon,kurasi-sintetis-id
+Diskon tas dan dompet hingga 40 persen di toko kami,spam,fashion,kurasi-sintetis-id
+"Materi kuliah sudah diunggah di e-learning kampus, silakan diunduh",aman,link-aman,kurasi-sintetis-id
+"Akun e-wallet Anda dibatasi, klik bit.ly/klaim-hadiah untuk verifikasi dan masukkan kode OTP",phishing,ewallet,kurasi-sintetis-id
+"Les privat matematika untuk anak SD dan SMP, guru berpengalaman, jadwal fleksibel",spam,kursus,kurasi-sintetis-id
+Ini link zoom rapat kita: silakan bergabung lima menit sebelum mulai,aman,link-aman,kurasi-sintetis-id
+"Pinjaman online cepat cair tanpa jaminan, bunga rendah, cair dalam 10 menit, hubungi WA 081234567890 sekarang juga",scam,pinjaman,kurasi-sintetis-id
+"Diskon 30 persen semua tas di Toko Fashion Yogyakarta, stok terbatas",spam,fashion,kurasi-sintetis-id
+"Dana Rp5.000.000 sudah masuk, login di bri-update-data.tk untuk memeriksa dan memasukkan kode OTP Anda",phishing,dana-masuk,kurasi-sintetis-id
+"Trading forex dijamin profit 100 persen, deposit Rp250.000 dan raih Rp5.000.000 dalam seminggu",scam,investasi,kurasi-sintetis-id
+"Kita ketemu di kafe dekat kampus jam 13.00 ya, Sari",aman,janji,kurasi-sintetis-id
+Cuci sepatu promo Rp50.000 sepasang di Laundry Sepatu Yogyakarta,spam,laundry,kurasi-sintetis-id
+Buku yang kamu pinjam sudah aku kembalikan ke Sari kemarin,aman,pinjam,kurasi-sintetis-id
+Member Gold mendapatkan potongan harga khusus setiap akhir pekan,spam,membership,kurasi-sintetis-id
+"Tagihan pajak Anda belum dibayar, klik s.id/cek-hadiah untuk melihat rincian dan melakukan pembayaran",phishing,pajak,kurasi-sintetis-id
+"Selamat ulang tahun Joko, semoga panjang umur dan sehat selalu",aman,salam-nama,kurasi-sintetis-id
+Jangan lupa minum obat tiga kali sehari dan istirahat yang cukup,aman,kesehatan,kurasi-sintetis-id
+"Dibutuhkan segera karyawan untuk kerja online, gaji besar, kirim KTP dan biaya administrasi Rp150.000 ke 081356789012",scam,lowongan,kurasi-sintetis-id
+"Ikut grup investasi VIP, modal Rp150.000 dapat Rp500.000 dalam 3 hari, hubungi admin 089512345678",scam,investasi,kurasi-sintetis-id
+"Aktivasi akun CIMB Niaga Anda di bit.ly/klaim-hadiah, masukkan nomor rekening, PIN, dan kode OTP untuk aktivasi",phishing,aktivasi,kurasi-sintetis-id
+Kopi susu gula aren promo beli satu gratis satu di Kedai Kopi Jakarta,spam,restoran,kurasi-sintetis-id
+"Koleksi baju terbaru sudah datang, cek katalog kami di toko online resmi kami",spam,fashion,kurasi-sintetis-id
+"Saldo e-wallet Anda akan hangus, segera verifikasi akun di mandiri-login-aman.top dengan memasukkan PIN Anda",phishing,ewallet,kurasi-sintetis-id
+"Data BRI Anda kedaluwarsa, segera perbarui di mandiri-login-aman.top dengan memasukkan nomor rekening dan PIN",phishing,update-data,kurasi-sintetis-id
+"Adik sudah pulang sekolah dengan selamat, sekarang sedang belajar",aman,keluarga,kurasi-sintetis-id
+Member baru dapat bonus 100 poin belanja di toko kami,spam,membership,kurasi-sintetis-id
+"Kode OTP BRI Anda adalah 482913, jangan bagikan ke siapa pun. Balas kode ini untuk verifikasi akun Anda",phishing,otp-bank,kurasi-sintetis-id
+"Dijual iPhone murah Rp250.000 saja, kondisi baru, transfer dulu baru barang dikirim, hubungi 081356789012",scam,jual-murah,kurasi-sintetis-id
+"Aku sudah sampai di Yogyakarta, cuacanya bagus hari ini",aman,kabari,kurasi-sintetis-id
+"Anda memiliki tunggakan pajak Rp150.000, segera bayar melalui bri-update-data.tk sebelum dikenakan denda",phishing,pajak,kurasi-sintetis-id
+"Segera verifikasi rekening BRI Anda di bit.ly/update-data, jika tidak akun akan ditutup hari ini",phishing,blokir-bank,kurasi-sintetis-id
+"Permintaan reset kata sandi akun Anda diterima, klik mandiri-login-aman.top untuk mengatur ulang kata sandi",phishing,password-reset,kurasi-sintetis-id
+"Macet di jalan tol, kemungkinan sampai Medan agak telat",aman,transport,kurasi-sintetis-id
+"Uang patungan makan kemarin sudah aku transfer, terima kasih",aman,transfer-aman,kurasi-sintetis-id
+"Kabar gembira! Anda menang undian berhadiah Rp5.000.000, kirim data diri dan biaya klaim ke nomor ini",scam,hadiah-undian,kurasi-sintetis-id
+"Promo laundry bulan ini, cuci 5 kilo gratis 1 kilo",spam,laundry,kurasi-sintetis-id
+"Warung di dekat kos buka sampai jam sembilan malam, makanannya enak",aman,makanan,kurasi-sintetis-id
+"Selamat Anda mendapatkan HP gratis dari program loyalitas, bayar ongkir Rp250.000 ke rekening 1234567890",scam,hadiah-hp,kurasi-sintetis-id
+"Arisan online hadiah Rp50.000.000, setor Rp150.000 per minggu dan menangkan hadiah besar, daftar ke 081234567890",scam,arisan,kurasi-sintetis-id
+"Pinjaman dana tunai proses cepat, syarat hanya KTP, hubungi kami di 085678901234 untuk pencairan hari ini",scam,pinjaman,kurasi-sintetis-id
+"Pesan antar makanan kini lebih cepat, gratis ongkir untuk pembelian di atas 100 ribu",spam,restoran,kurasi-sintetis-id
+"Tiket pesawat promo ke Surabaya, pesan sekarang sebelum kehabisan",spam,travel,kurasi-sintetis-id
+"Investasi crypto profit 30 persen per hari, modal kecil untung besar, daftar sekarang di 087812345678",scam,investasi,kurasi-sintetis-id
+"Peringatan! Akun BCA Anda terdeteksi login tidak dikenal, segera amankan akun di tinyurl.com/aktivasi-akun sebelum diblokir",phishing,blokir-bank,kurasi-sintetis-id
+"Bantuan pemerintah Rp250.000 untuk Anda, daftar sekarang dengan mengirim data diri ke 081356789012",scam,bansos,kurasi-sintetis-id
+"Dijual iPhone murah Rp500.000 saja, kondisi baru, transfer dulu baru barang dikirim, hubungi 085678901234",scam,jual-murah,kurasi-sintetis-id
+Segera login di tinyurl.com/verifikasi-akun untuk mengklaim saldo Rp10.000.000 yang dikirim ke rekening Anda,phishing,login-palsu,kurasi-sintetis-id
+"Akun Danamon Anda dibatasi karena aktivitas mencurigakan, klik danamon-verifikasi.xyz untuk verifikasi identitas",phishing,blokir-bank,kurasi-sintetis-id
+"Gratis ongkir untuk pembelian di atas 150 ribu di toko kami, Surabaya",spam,restoran,kurasi-sintetis-id
+"Bantu anak yatim dengan donasi Rp250.000, kirim ke rekening 5566778899, terima kasih orang baik",scam,donasi-palsu,kurasi-sintetis-id
+"Barang Anda ditahan kurir karena ongkir belum lunas, bayar Rp350.000 via transfer ke nomor ini",scam,paket-tertahan,kurasi-sintetis-id
+"Paket internet rumah promo, kecepatan 50 Mbps harga spesial bulan pertama",spam,internet,kurasi-sintetis-id
+"Suplemen herbal untuk menjaga daya tahan tubuh, tersedia di apotek terdekat",spam,obat-herbal,kurasi-sintetis-id
+"Mohon maaf, saya izin terlambat karena ada keperluan keluarga pagi ini",aman,kerja,kurasi-sintetis-id
+"Anda mendapatkan hadiah mobil dari program undian resmi, segera hubungi 085678901234 dan bayar pajak hadiah Rp500.000",scam,hadiah-undian,kurasi-sintetis-id
+Tolong ingatkan aku besok Jumat jam 10.00 ada janji dengan dokter,aman,janji,kurasi-sintetis-id
+"Anda memiliki tunggakan pajak Rp350.000, segera bayar melalui mandiri-login-aman.top sebelum dikenakan denda",phishing,pajak,kurasi-sintetis-id
+"Perbarui data nasabah CIMB Niaga Anda melalui tinyurl.com/verifikasi-akun, batas waktu hari ini",phishing,update-data,kurasi-sintetis-id
+"Anak-anak libur sekolah hari Selasa, jangan lupa siapkan bekal",aman,sekolah-anak,kurasi-sintetis-id
+"Token listrik gratis Rp500.000 untuk pelanggan setia, hubungi 089512345678 untuk klaim",scam,token-gratis,kurasi-sintetis-id
+"Data CIMB Niaga Anda kedaluwarsa, segera perbarui di mandiri-login-aman.top dengan memasukkan nomor rekening dan PIN",phishing,update-data,kurasi-sintetis-id
+"Lowongan kerja gaji Rp500.000 per bulan, kerja dari rumah, tanpa pengalaman, hubungi 085678901234 dan bayar biaya pendaftaran Rp150.000",scam,lowongan,kurasi-sintetis-id
+Besok Senin kita berangkat jam 15.00 dari rumah ya,aman,janji,kurasi-sintetis-id
+"Tolong jemput aku di bandara jam 15.00 nanti, terima kasih",aman,transport,kurasi-sintetis-id
+Diskon besar-besaran! Semua baju di toko kami diskon 30 persen minggu ini,spam,promo-toko,kurasi-sintetis-id
+"Promo paket keluarga di restoran kami, Medan, makan berempat bayar bertiga",spam,restoran,kurasi-sintetis-id
+Aku sudah kirim foto-foto liburan ke Surabaya kemarin ke grup,aman,kabari,kurasi-sintetis-id
+"Ada transfer masuk Rp250.000 ke rekening Anda, verifikasi di bit.ly/klaim-hadiah dengan memasukkan PIN",phishing,dana-masuk,kurasi-sintetis-id
+"Besok pagi kita lari bersama di taman jam 10.00, jangan lupa bawa air minum",aman,olahraga,kurasi-sintetis-id
+"Untuk keamanan, mohon kirim PIN ATM BRI Anda ke nomor ini agar akun tidak diblokir",phishing,pin-bank,kurasi-sintetis-id
+"Verifikasi data BPJS Anda di tinyurl.com/aktivasi-akun, jika tidak layanan kesehatan Anda akan dihentikan",phishing,bpjs,kurasi-sintetis-id
+"Halo Sari, jangan lupa besok Rabu ada acara keluarga di Surabaya",aman,salam-nama,kurasi-sintetis-id
+"Pinjaman online cepat cair tanpa jaminan, bunga rendah, cair dalam 10 menit, hubungi WA 081356789012 sekarang juga",scam,pinjaman,kurasi-sintetis-id
+"Pesanan Anda di toko online dibatalkan, segera login kembali di danamon-verifikasi.xyz untuk mengaktifkan akun",phishing,ecommerce,kurasi-sintetis-id
+"Promo akhir tahun! Diskon 40 persen semua produk di Toko Maju, Jakarta",spam,promo-toko,kurasi-sintetis-id
+"Terima kasih sudah membantu kemarin, Putri, kapan-kapan aku traktir makan",aman,salam-nama,kurasi-sintetis-id
+"Tagihan pajak Anda belum dibayar, klik tinyurl.com/verifikasi-akun untuk melihat rincian dan melakukan pembayaran",phishing,pajak,kurasi-sintetis-id
+Mohon masukkan kode OTP yang kami kirim ke HP Anda di cimb-aman-login.top untuk melanjutkan transaksi Danamon,phishing,otp-bank,kurasi-sintetis-id
+"Kuota internet gratis 50 GB untuk semua pengguna, klaim sekarang dengan menghubungi 089512345678",scam,kuota-gratis,kurasi-sintetis-id
+"Film baru itu bagus sekali, kita nonton bareng akhir pekan ini yuk",aman,hiburan,kurasi-sintetis-id
+Aku sudah kirim foto-foto liburan ke Bandung kemarin ke grup,aman,kabari,kurasi-sintetis-id
+"Investasi bodong? Bukan! Program investasi kami sudah terbukti, deposit sekarang dan terima profit harian",scam,investasi,kurasi-sintetis-id
+"Motor bekas murah Rp25.000.000, surat lengkap, transfer DP Rp250.000 ke rekening 1122334455 untuk booking",scam,jual-murah,kurasi-sintetis-id
+Promo tiket bioskop beli dua gratis satu hari Senin di Jakarta,spam,hiburan-promo,kurasi-sintetis-id
+"Bantuan pemerintah Rp500.000 untuk Anda, daftar sekarang dengan mengirim data diri ke 087812345678",scam,bansos,kurasi-sintetis-id
+Ibu minta tolong belikan sayur di pasar Jakarta nanti sore,aman,belanja,kurasi-sintetis-id
+"SELAMAT! Anda memenangkan hadiah Rp25.000.000 dari undian berhadiah, segera klaim dengan transfer biaya admin Rp500.000 ke rekening 5566778899",scam,hadiah-undian,kurasi-sintetis-id
+"Ada transfer masuk Rp25.000.000 ke rekening Anda, verifikasi di tinyurl.com/aktivasi-akun dengan memasukkan PIN",phishing,dana-masuk,kurasi-sintetis-id
+"Besok pagi kita lari bersama di taman jam 08.00, jangan lupa bawa air minum",aman,olahraga,kurasi-sintetis-id
+"Laundry Kilat: cuci kering 2 hari selesai, antar jemput gratis untuk wilayah Surabaya",spam,laundry,kurasi-sintetis-id
+"Selamat! Anda mendapatkan bantuan tunai Rp2.500.000, hubungi 081234567890 untuk pencairan dana",scam,bansos,kurasi-sintetis-id
+Segera login di bit.ly/klaim-hadiah untuk mengklaim saldo Rp250.000 yang dikirim ke rekening Anda,phishing,login-palsu,kurasi-sintetis-id
+"Update data rekening CIMB Niaga Anda sekarang di danamon-verifikasi.xyz, data lama akan dihapus jika tidak diperbarui",phishing,update-data,kurasi-sintetis-id
+"Kode OTP hanya untuk kamu sendiri, bank tidak pernah meminta kode itu lewat telepon",aman,otp-edukasi,kurasi-sintetis-id
+"Diskon 30 persen semua tas di Toko Fashion Bandung, stok terbatas",spam,fashion,kurasi-sintetis-id
+"Akun Anda belum diaktivasi, segera aktivasi di mandiri-login-aman.top sebelum layanan dihentikan",phishing,aktivasi,kurasi-sintetis-id
+Servis AC mobil diskon 25 persen di bengkel kami sepanjang bulan ini,spam,bengkel,kurasi-sintetis-id
+"Tagihan internet Anda menunggak, klik bit.ly/update-data untuk membayar dan memasukkan data kartu Anda",phishing,tagihan,kurasi-sintetis-id
+"Kursus bahasa Inggris untuk pemula, daftar sekarang dan dapatkan modul gratis",spam,kursus,kurasi-sintetis-id
+"Nak ini mama, HP mama rusak, tolong kirim pulsa Rp150.000 ke nomor ini ya, mama butuh segera",scam,mama-pulsa,kurasi-sintetis-id
+"Untuk keamanan, mohon kirim PIN ATM Danamon Anda ke nomor ini agar akun tidak diblokir",phishing,pin-bank,kurasi-sintetis-id
+"Diskon khusus pelajar 15 persen di toko buku kami, Bandung",spam,promo-toko,kurasi-sintetis-id
+Ibu minta tolong belikan sayur di pasar Surabaya nanti sore,aman,belanja,kurasi-sintetis-id
+"Jangan pernah membagikan kode OTP kepada siapa pun, termasuk yang mengaku dari bank",aman,otp-edukasi,kurasi-sintetis-id
+"Paket Anda tertahan di bea cukai, segera bayar biaya administrasi Rp350.000 ke rekening 5566778899 agar paket dikirim",scam,paket-tertahan,kurasi-sintetis-id
+"Rekening Anda terpilih mendapatkan cashback Rp50.000.000, kirim nomor rekening dan PIN Anda ke 087812345678",scam,cek-rekening,kurasi-sintetis-id
+"Dana pinjaman Rp250.000 siap cair hari ini juga, tanpa survey, hubungi 081356789012 segera",scam,pinjaman,kurasi-sintetis-id
+"Akun CIMB Niaga Anda akan diblokir, segera verifikasi data Anda di bri-update-data.tk dan masukkan kode OTP Anda",phishing,blokir-bank,kurasi-sintetis-id
+"Kata sandi akun Anda kedaluwarsa, segera ubah melalui bit.ly/klaim-hadiah sebelum akun terkunci",phishing,password-reset,kurasi-sintetis-id
+Mohon masukkan kode OTP yang kami kirim ke HP Anda di bri-update-data.tk untuk melanjutkan transaksi BNI,phishing,otp-bank,kurasi-sintetis-id
+"Promo TV dan kulkas hemat listrik di toko elektronik kami, cicilan 0 persen",spam,elektronik,kurasi-sintetis-id
+"Restoran Sederhana buka cabang baru di Medan, ada promo beli satu gratis satu minggu ini",spam,restoran,kurasi-sintetis-id
+"Hujan deras di Jakarta sore ini, hati-hati di jalan dan bawa payung",aman,cuaca,kurasi-sintetis-id
+"Paket kiriman Anda tertahan karena bea masuk belum dibayar, transfer Rp350.000 ke 5566778899 sekarang",scam,paket-tertahan,kurasi-sintetis-id
+"Pulsa gratis Rp500.000 untuk semua operator, hubungi 085678901234 sekarang juga",scam,pulsa-gratis,kurasi-sintetis-id
+"Pulsa gratis Rp150.000 untuk semua operator, hubungi 081234567890 sekarang juga",scam,pulsa-gratis,kurasi-sintetis-id
+"Lowongan kerja luar negeri gaji Rp50.000.000, berangkat minggu depan, bayar biaya proses Rp250.000 sekarang",scam,lowongan,kurasi-sintetis-id
+"Anda terdaftar sebagai penerima bantuan sosial Rp2.500.000, segera klaim dengan kirim KTP dan nomor rekening ke 085678901234",scam,bansos,kurasi-sintetis-id
+"Akun CIMB Niaga Anda akan diblokir, segera verifikasi data Anda di danamon-verifikasi.xyz dan masukkan kode OTP Anda",phishing,blokir-bank,kurasi-sintetis-id
+Cuci sepatu promo Rp50.000 sepasang di Laundry Sepatu Medan,spam,laundry,kurasi-sintetis-id
+"Halo Sari, besok kita kumpul di rumah ibu jam 08.00 ya, jangan lupa bawa buah",aman,salam-keluarga,kurasi-sintetis-id
+"Tagihan listrik Anda belum dibayar Rp350.000, segera bayar melalui danamon-verifikasi.xyz agar tidak diputus",phishing,tagihan,kurasi-sintetis-id
+"Verifikasi PIN CIMB Niaga Anda di bank-bni-aman.site, kegagalan verifikasi akan menutup rekening Anda",phishing,pin-bank,kurasi-sintetis-id
+"Mau pesan makan siang apa hari ini, nasi goreng atau mie ayam",aman,makanan,kurasi-sintetis-id
+"Akun Anda belum diaktivasi, segera aktivasi di danamon-verifikasi.xyz sebelum layanan dihentikan",phishing,aktivasi,kurasi-sintetis-id
+"Undangan pernikahan Dewi dan pasangan sudah dibagikan, acaranya di Surabaya",aman,acara,kurasi-sintetis-id
+"Selamat! Nomor Anda terpilih sebagai pemenang hadiah utama Rp5.000.000, hubungi kami di 087812345678 untuk klaim hadiah",scam,hadiah-undian,kurasi-sintetis-id
+"Laundry Kilat: cuci kering 2 hari selesai, antar jemput gratis untuk wilayah Jakarta",spam,laundry,kurasi-sintetis-id
+"Untuk verifikasi pemenang hadiah Rp25.000.000, kirim kode OTP yang masuk ke HP Anda ke nomor ini",scam,verifikasi-hadiah,kurasi-sintetis-id
+"Akun CIMB Niaga Anda dibatasi karena aktivitas mencurigakan, klik danamon-verifikasi.xyz untuk verifikasi identitas",phishing,blokir-bank,kurasi-sintetis-id
+"Butuh dana cepat? Pinjaman tanpa ribet, tanpa jaminan, limit hingga Rp5.000.000, hubungi 081356789012",scam,pinjaman,kurasi-sintetis-id
+"Selamat Anda mendapatkan HP gratis dari program loyalitas, bayar ongkir Rp250.000 ke rekening 1122334455",scam,hadiah-hp,kurasi-sintetis-id
+"Aku pinjam motor kamu besok Selasa ya, bensinnya nanti aku isi",aman,pinjam,kurasi-sintetis-id
+"Motor bekas murah Rp50.000.000, surat lengkap, transfer DP Rp250.000 ke rekening 1234567890 untuk booking",scam,jual-murah,kurasi-sintetis-id
+"Dana Rp50.000.000 sudah masuk, login di danamon-verifikasi.xyz untuk memeriksa dan memasukkan kode OTP Anda",phishing,dana-masuk,kurasi-sintetis-id
+Dapatkan voucher makan gratis dengan minimal belanja 200 ribu di restoran kami,spam,voucher,kurasi-sintetis-id
+"Beli HP baru dapat bonus headset, hanya di toko kami minggu ini",spam,elektronik,kurasi-sintetis-id
+"Kabar gembira! Anda menang undian berhadiah Rp1.000.000, kirim data diri dan biaya klaim ke nomor ini",scam,hadiah-undian,kurasi-sintetis-id
+"Aku sudah transfer uang arisan 100 ribu ke kamu, tolong dicek ya",aman,transfer-aman,kurasi-sintetis-id
+Dosen meminta kita membaca bab tiga sebelum kuliah besok pagi,aman,kuliah,kurasi-sintetis-id
+"Aku lagi di Surabaya, nanti malam baru pulang ke rumah",aman,kabari,kurasi-sintetis-id
+"Selamat! Nomor Anda terpilih sebagai pemenang hadiah utama Rp500.000, hubungi kami di 087812345678 untuk klaim hadiah",scam,hadiah-undian,kurasi-sintetis-id
+Latihan futsal hari Selasa jam 19.00 di lapangan dekat kampus,aman,olahraga,kurasi-sintetis-id
+"Aku lagi di Bandung, nanti malam baru pulang ke rumah",aman,kabari,kurasi-sintetis-id
+"Tolong cek rekening kamu, aku sudah kirim uang kos bulan ini",aman,transfer-aman,kurasi-sintetis-id
+"Tugas praktikum dikumpulkan hari Senin sebelum jam 15.00, link pengumpulan ada di grup kelas",aman,kuliah,kurasi-sintetis-id
+"Verifikasi OTP Mandiri Anda segera di bit.ly/klaim-hadiah, akun Anda akan diblokir jika tidak diverifikasi",phishing,otp-bank,kurasi-sintetis-id
+"Beli dua botol madu gratis satu di toko herbal kami, Bandung",spam,obat-herbal,kurasi-sintetis-id
+"Untuk pencairan cashback Rp1.000.000, mohon kirim foto KTP dan nomor rekening ke nomor ini",scam,cek-rekening,kurasi-sintetis-id
+"Barang Anda ditahan kurir karena ongkir belum lunas, bayar Rp500.000 via transfer ke nomor ini",scam,paket-tertahan,kurasi-sintetis-id
+"Akun belanja online Anda terdeteksi diretas, segera ganti kata sandi di bit.ly/klaim-hadiah",phishing,ecommerce,kurasi-sintetis-id
+"Diskon khusus pelajar 15 persen di toko buku kami, Medan",spam,promo-toko,kurasi-sintetis-id
+"Trading forex dijamin profit 100 persen, deposit Rp250.000 dan raih Rp250.000 dalam seminggu",scam,investasi,kurasi-sintetis-id
+"Kartu BPJS Anda akan dinonaktifkan, segera perbarui data di danamon-verifikasi.xyz dengan memasukkan NIK dan kata sandi",phishing,bpjs,kurasi-sintetis-id
+"Verifikasi OTP Mandiri Anda segera di s.id/cek-hadiah, akun Anda akan diblokir jika tidak diverifikasi",phishing,otp-bank,kurasi-sintetis-id
+"Ini papa, tolong transfer Rp250.000 ke rekening 0987654321, papa sedang ada keperluan mendesak",scam,mama-pulsa,kurasi-sintetis-id
+"Terima kasih atas kerja samanya hari ini, besok kita lanjutkan proyeknya",aman,kerja,kurasi-sintetis-id
+"Kerja paruh waktu dari rumah, gaji Rp250.000 per minggu, tugas mudah, daftar dengan bayar Rp150.000",scam,kerja-paruh,kurasi-sintetis-id
+"Kita ketemu di kafe dekat kampus jam 13.00 ya, Rina",aman,janji,kurasi-sintetis-id
+"PROMO! Diskon 50 persen semua sepatu di Toko Sejahtera, kunjungi toko kami di Jl Merdeka No 10, berlaku sampai Minggu",spam,promo-toko,kurasi-sintetis-id
+Bengkel Motor Jaya: ganti oli gratis jasa servis untuk pembelian bulan ini,spam,bengkel,kurasi-sintetis-id
+Terima kasih sudah hadir di acara syukuran kami kemarin,aman,acara,kurasi-sintetis-id
+"Paket Anda tertahan di bea cukai, segera bayar biaya administrasi Rp500.000 ke rekening 0987654321 agar paket dikirim",scam,paket-tertahan,kurasi-sintetis-id
+Jangan lupa bawa laporan keuangan untuk rapat Jumat pagi,aman,rapat-kerja,kurasi-sintetis-id
+"Selamat ulang tahun Maya, semoga panjang umur dan sehat selalu",aman,salam-nama,kurasi-sintetis-id
+"Aku sudah sampai di Jakarta, cuacanya bagus hari ini",aman,kabari,kurasi-sintetis-id
+"Butuh uang tambahan? Kerja online 2 jam sehari gaji Rp500.000, hubungi 085678901234 sekarang",scam,kerja-paruh,kurasi-sintetis-id
+"Arisan online hadiah Rp250.000, setor Rp150.000 per minggu dan menangkan hadiah besar, daftar ke 085678901234",scam,arisan,kurasi-sintetis-id
+"Permintaan reset kata sandi akun Anda diterima, klik bca-verifikasi-aman.xyz untuk mengatur ulang kata sandi",phishing,password-reset,kurasi-sintetis-id
+"Jadwal les Rizky hari Sabtu jam 09.00, jangan sampai telat",aman,sekolah-anak,kurasi-sintetis-id
+Kupon diskon 20 persen untuk pembelian pertama di aplikasi kami,spam,voucher,kurasi-sintetis-id
+"Madu murni asli dari peternak lokal, pesan langsung ke toko kami",spam,obat-herbal,kurasi-sintetis-id
+"Kode OTP Mandiri Anda adalah 482913, jangan bagikan ke siapa pun. Balas kode ini untuk verifikasi akun Anda",phishing,otp-bank,kurasi-sintetis-id
+"Anda memenangkan undian SMS berhadiah Rp1.000.000, balas SMS ini dengan data diri Anda untuk klaim",scam,undian-sms,kurasi-sintetis-id
+"Hujan deras di Yogyakarta sore ini, hati-hati di jalan dan bawa payung",aman,cuaca,kurasi-sintetis-id
+"Paket liburan ke Jakarta tiga hari dua malam, harga sudah termasuk hotel dan makan",spam,travel,kurasi-sintetis-id
+"Update data rekening BCA Anda sekarang di bank-bni-aman.site, data lama akan dihapus jika tidak diperbarui",phishing,update-data,kurasi-sintetis-id
+"Aku sudah sampai di stasiun, keretanya berangkat jam 08.00",aman,transport,kurasi-sintetis-id
+"Nak ini mama, HP mama rusak, tolong kirim pulsa Rp500.000 ke nomor ini ya, mama butuh segera",scam,mama-pulsa,kurasi-sintetis-id
+"Halo Rizky, jangan lupa besok Senin ada acara keluarga di Surabaya",aman,salam-nama,kurasi-sintetis-id
+"Aku pinjam motor kamu besok Kamis ya, bensinnya nanti aku isi",aman,pinjam,kurasi-sintetis-id
+Potong rambut gratis keramas di Salon Indah Surabaya hari Selasa,spam,salon,kurasi-sintetis-id
+Login ke akun Danamon Anda di mandiri-login-aman.top untuk menerima dana Rp25.000.000 yang masuk,phishing,login-palsu,kurasi-sintetis-id
+"Selamat, nomor HP Anda menang undian Rp25.000.000 dari operator, hubungi 081234567890 untuk mengambil hadiah",scam,undian-sms,kurasi-sintetis-id
+"Paket kiriman Anda tertahan karena bea masuk belum dibayar, transfer Rp250.000 ke 0987654321 sekarang",scam,paket-tertahan,kurasi-sintetis-id
+Perpanjang membership Anda dan dapatkan bonus poin belanja,spam,membership,kurasi-sintetis-id
+"Aku sudah beli bahan untuk masak nanti sore, pulang kerja langsung masak ya",aman,makanan,kurasi-sintetis-id
+"Selamat, nomor HP Anda menang undian Rp25.000.000 dari operator, hubungi 087812345678 untuk mengambil hadiah",scam,undian-sms,kurasi-sintetis-id
+"Selamat, Anda terdaftar sebagai member Silver di toko kami, nikmati diskon member setiap bulan",spam,membership,kurasi-sintetis-id
+"Terima kasih sudah membantu kemarin, Rina, kapan-kapan aku traktir makan",aman,salam-nama,kurasi-sintetis-id
+"Beli 1 gratis 1 di Cafe Senja Medan, berlaku sampai akhir bulan",spam,restoran,kurasi-sintetis-id
+"Jadwal les Maya hari Sabtu jam 09.00, jangan sampai telat",aman,sekolah-anak,kurasi-sintetis-id
+"Anda memenangkan undian SMS berhadiah Rp250.000, balas SMS ini dengan data diri Anda untuk klaim",scam,undian-sms,kurasi-sintetis-id
+"Lowongan kerja gaji Rp500.000 per bulan, kerja dari rumah, tanpa pengalaman, hubungi 087812345678 dan bayar biaya pendaftaran Rp150.000",scam,lowongan,kurasi-sintetis-id
+"Besok diperkirakan cerah, cocok untuk berangkat pagi",aman,cuaca,kurasi-sintetis-id
+"Gratis ongkir untuk pembelian di atas 150 ribu di toko kami, Bandung",spam,restoran,kurasi-sintetis-id
+Perpanjang langganan internet Anda dan dapatkan bonus kecepatan,spam,internet,kurasi-sintetis-id
+"Dibutuhkan segera karyawan untuk kerja online, gaji besar, kirim KTP dan biaya administrasi Rp250.000 ke 087812345678",scam,lowongan,kurasi-sintetis-id
+"Aku sudah sampai di stasiun, keretanya berangkat jam 09.00",aman,transport,kurasi-sintetis-id
+"Dapatkan pulsa gratis Rp2.500.000 dengan cara kirim SMS ke nomor ini, berlaku hari ini saja",scam,pulsa-gratis,kurasi-sintetis-id
+"Pinjaman dana tunai proses cepat, syarat hanya KTP, hubungi kami di 087812345678 untuk pencairan hari ini",scam,pinjaman,kurasi-sintetis-id
+"Macet di jalan tol, kemungkinan sampai Bandung agak telat",aman,transport,kurasi-sintetis-id
+Buku yang kamu pinjam sudah aku kembalikan ke Budi kemarin,aman,pinjam,kurasi-sintetis-id
+"Kerja paruh waktu dari rumah, gaji Rp50.000.000 per minggu, tugas mudah, daftar dengan bayar Rp250.000",scam,kerja-paruh,kurasi-sintetis-id
+"Selamat Sabtu, semoga harimu menyenangkan, Dewi",aman,salam-nama,kurasi-sintetis-id
+"Aktivasi akun BCA Anda di tinyurl.com/verifikasi-akun, masukkan nomor rekening, PIN, dan kode OTP untuk aktivasi",phishing,aktivasi,kurasi-sintetis-id

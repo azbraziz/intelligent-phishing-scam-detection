@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="id" class="bg-zinc-50">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panduan Build APK — Intelligent Phishing &amp; Scam Detection System</title>
+
+<body class="text-zinc-900">
+<main class="mx-auto max-w-5xl px-6 py-10 space-y-10">
+
+  <header class="border-b border-zinc-200 pb-6">
+    <p class="text-xs uppercase tracking-widest text-zinc-500">Panduan · 2026-12-08 · Windows 11 · Flutter 3.x</p>
+    <h1 class="mt-2 text-4xl font-semibold tracking-tight">Panduan Build APK di Laptop</h1>
+    <p class="mt-3 text-lg text-zinc-600 max-w-2xl">Intelligent Phishing &amp; Scam Detection System — Fase 1 URL Detection + Fase 2 Message Detection Bahasa Indonesia. Dari nol sampai APK terpasang di HP, termasuk cara jalanin backend-nya.</p>
+  </header>
+
+  <section class="rounded-xl bg-white border border-zinc-200 p-6 shadow-sm">
+    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500">TL;DR — Ringkasnya</h2>
+    <ul class="mt-3 space-y-2 text-zinc-800">
+      <li class="flex gap-3"><span class="text-emerald-600">✓</span><span><strong>Yang kamu butuh:</strong> Laptop Windows 11, Python 3.11+, Flutter SDK 3.x, Android Studio + Android SDK, HP Android / emulator, Wi-Fi yang sama untuk HP fisik.</span></li>
+      <li class="flex gap-3"><span class="text-emerald-600">✓</span><span><strong>Urutan wajib:</strong> Pindah proyek (zip 4,3 MB) → pasang Python + venv backend → pasang Flutter → <code>flutter create .</code> di folder <code>mobile/</code> → <code>flutter pub get</code> → jalanin backend dulu → <code>flutter run</code> buat ngetes → <code>flutter build apk --release</code>.</span></li>
+      <li class="flex gap-3"><span class="text-amber-600">!</span><span><strong>Jangan kebalik:</strong> APK tanpa backend yang jalan cuma bisa Mode Demo, bukan hasil model ML. Backend harus jalan dulu sebelum ngetes.</span></li>
+      <li class="flex gap-3"><span class="text-amber-600">!</span><span><strong>Alamat server beda:</strong> Emulator pakai <code>http://10.0.2.2:8000</code>, HP fisik pakai IP LAN laptop, contoh <code>http://192.168.1.10:8000</code>. Jangan pakai <code>localhost</code> di HP.</span></li>
+    </ul>
+  </section>
+
+  <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Proyek</p>
+      <p class="mt-1 text-2xl font-semibold">v1.2.0+1</p>
+      <p class="text-xs text-zinc-500 mt-1">Flutter, 14 file Dart</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Model URL</p>
+      <p class="mt-1 text-2xl font-semibold">97,69%</p>
+      <p class="text-xs text-zinc-500 mt-1">RandomForest, UCI 11.055</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Model Pesan</p>
+      <p class="mt-1 text-2xl font-semibold">96,55%</p>
+      <p class="text-xs text-zinc-500 mt-1">TF-IDF + Logistic Regression, ID 286 pesan</p>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-4">
+      <p class="text-xs uppercase text-zinc-500">Estimasi waktu</p>
+      <p class="mt-1 text-2xl font-semibold">60–90 mnt</p>
+      <p class="text-xs text-zinc-500 mt-1">Pertama kali, termasuk download SDK</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">0. Pindahin proyek ke laptop</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3 text-zinc-800">
+      <p>File proyek sudah disiapkan sebagai zip bersih (tanpa <code>__pycache__</code>):</p>
+      <p><strong>intelligent-phishing-scam-detection.zip — 4,3 MB</strong></p>
+      <p>Isinya lengkap: <code>backend/</code>, <code>mobile/</code>, <code>models/best_model.pkl</code> (RandomForest v1), <code>message_detection/models/message_model.json</code>, <code>data/tranco_top100k.txt</code>, <code>docs/</code>, <code>results/</code>, <code>scripts/</code>.</p>
+      <ol class="list-decimal pl-5 space-y-2">
+        <li>Download / copy zip itu ke laptop, contoh ke <code>C:\Users\Azzabar\Projects\</code></li>
+        <li>Klik kanan → Extract All. Hasilnya folder <code>intelligent-phishing-scam-detection\</code></li>
+        <li>Jangan rename folder <code>mobile/</code> dan <code>backend/</code> — banyak path di panduan ini ngacu ke nama itu.</li>
+      </ol>
+      <p class="text-sm text-zinc-600">Catatan: file <code>best_model.pkl</code> itu model yang sama seperti yang sudah kamu setujui di-load tanggal 2026-12-08. Jangan ganti dengan model lain tanpa cek dulu.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">1. Pasang Python + backend</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-4 text-zinc-800">
+      <p><strong>Kenapa dulu?</strong> Backend FastAPI itu otaknya. App Flutter cuma nanya ke backend. Kalau backend mati, hasil di app cuma Mode Demo.</p>
+      <ol class="list-decimal pl-5 space-y-3">
+        <li>Pasang <strong>Python 3.11 atau 3.12</strong> dari python.org. Saat install, centang <strong>Add Python to PATH</strong>.</li>
+        <li>Buka PowerShell / Terminal baru, cek:
+          <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto mt-2">python --version
+pip --version</pre>
+        </li>
+        <li>Masuk ke folder backend dan buat venv:
+          <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto mt-2">cd C:\Users\Azzabar\Projects\intelligent-phishing-scam-detection\backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt</pre>
+          <p class="text-sm text-zinc-600 mt-2">Isi requirements: fastapi 0.165.0, uvicorn 0.55.0, scikit-learn 1.9.1, joblib, pandas, numpy, requests, beautifulsoup4, python-whois, dnspython, dll. Install pertama bisa 3–5 menit.</p>
+        </li>
+        <li>Tes backend jalan:
+          <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto mt-2">$env:PHISHING_LOAD_MODEL=1
+python -m uvicorn app:app --host 0.0.0.0 --port 8000</pre>
+          <p class="text-sm text-zinc-600 mt-2">Harus muncul log Uvicorn running on http://0.0.0.0:8000. Buka di browser <code>http://127.0.0.1:8000/health</code> — harus balas <code>model_loaded: true</code>. Kalau <code>false</code>, berarti <code>PHISHING_LOAD_MODEL=1</code> belum ke-set, atau file <code>models/best_model.pkl</code> tidak ketemu. Tanpa variabel itu API pakai fallback rule-based dan ditandai <code>"fallback": true</code>.</p>
+        </li>
+      </ol>
+      <p class="text-sm bg-amber-50 border border-amber-200 rounded-lg p-3">Biarkan terminal backend ini tetap jalan selama ngetes app. Jangan ditutup. Buka terminal baru untuk perintah Flutter.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">2. Pasang Flutter + Android Studio</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-4 text-zinc-800">
+      <ol class="list-decimal pl-5 space-y-3">
+        <li>Download <strong>Flutter SDK 3.x</strong> (Windows) dari docs.flutter.dev/get-started/install. Extract ke <code>C:\src\flutter</code> — jangan di folder yang ada spasi, jangan di <code>Program Files</code>.</li>
+        <li>Tambah ke PATH: <code>C:\src\flutter\bin</code>. Tutup dan buka lagi PowerShell, cek:
+          <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto mt-2">flutter --version
+flutter doctor</pre>
+        </li>
+        <li>Pasang <strong>Android Studio</strong>. Saat pertama buka, ikuti setup wizard sampai Android SDK terpasang. Di Android Studio → SDK Manager, pastikan terpasang: Android SDK Platform (API 34 atau 35), Android SDK Build-Tools, Android Emulator.</li>
+        <li>Jalankan:
+          <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto mt-2">flutter doctor --android-licenses</pre>
+          Tekan <code>y</code> untuk semua lisensi sampai selesai.
+        </li>
+        <li>Cek lagi <code>flutter doctor</code> — idealnya semua centang hijau, kecuali mungkin Visual Studio (tidak wajib untuk APK Android) dan Chrome (opsional).</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">3. Siapin folder mobile (flutter create)</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3 text-zinc-800">
+      <p>Folder <code>mobile/</code> di proyek ini sengaja belum punya folder <code>android/</code> / <code>ios/</code> — itu dibuat oleh <code>flutter create</code>, tanpa menimpa kode di <code>lib/</code>.</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">cd C:\Users\Azzabar\Projects\intelligent-phishing-scam-detection\mobile
+flutter create . --project-name phishing_detector --org com.azzabar.phishing_detector
+flutter pub get
+flutter analyze</pre>
+      <p><code>flutter analyze</code> harus lolos tanpa error berat. Warning kecil soal lint boleh diabaikan dulu, error harus dibenerin sebelum build.</p>
+      <p class="text-sm text-zinc-600">Dependensi di pubspec.yaml: http 1.2.0, intl 0.19.0, shared_preferences 2.2.2, receive_sharing_intent_plus 1.0.1, flutter_localizations. Versi Flutter minimal 3.22.0, SDK Dart &gt;=3.0.0 &lt;4.0.0.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">4. Atur alamat server (baseUrl) — ini yang paling sering salah</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Kamu ngetes pakai</th>
+            <th class="px-4 py-2 font-medium">baseUrl</th>
+            <th class="px-4 py-2 font-medium">Catatan</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr>
+            <td class="px-4 py-3 font-medium">Emulator Android</td>
+            <td class="px-4 py-3"><code>http://10.0.2.2:8000</code></td>
+            <td class="px-4 py-3 text-zinc-600">Ini default di lib/config.dart. Jangan ganti.</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-medium">HP fisik, Wi-Fi sama</td>
+            <td class="px-4 py-3"><code>http://192.168.1.10:8000</code></td>
+            <td class="px-4 py-3 text-zinc-600">Ganti 192.168.1.10 dengan IP LAN laptopmu. Cek dengan <code>ipconfig</code> → IPv4 Address.</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-medium">HP fisik, cara gampang</td>
+            <td class="px-4 py-3"><code>--dart-define</code></td>
+            <td class="px-4 py-3 text-zinc-600">Tanpa ubah kode, lihat perintah di bawah.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 mt-4 space-y-3 text-zinc-800">
+      <p><strong>Untuk HP fisik, tanpa ubah kode:</strong></p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">flutter run --dart-define=API_BASE_URL=http://192.168.1.10:8000</pre>
+      <p><strong>Untuk HP fisik, ubah kode permanen:</strong> edit <code>defaultValue</code> di <code>mobile/lib/config.dart</code>. Backend harus jalan dengan <code>--host 0.0.0.0</code> dan firewall Windows harus izinkan port 8000. Kalau HP tidak bisa connect, pertama cek: laptop dan HP satu Wi-Fi? Firewall sudah allow? Backend masih jalan?</p>
+      <p class="text-sm text-zinc-600">Jangan pakai <code>localhost</code> atau <code>127.0.0.1</code> di HP — itu menunjuk ke HP itu sendiri, bukan laptop.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">5. Jalankan dulu buat ngetes (sebelum build APK)</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3 text-zinc-800">
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">flutter run</pre>
+      <p>Atau untuk HP fisik:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">flutter run --dart-define=API_BASE_URL=http://192.168.1.10:8000</pre>
+      <p>Untuk emulator, buat dulu AVD di Android Studio → Device Manager → Create Device (Pixel 7, API 34) → jalankan emulatornya, baru <code>flutter run</code>.</p>
+      <p><strong>Yang harus kamu cek di app:</strong> tab URL bisa cek google.com → Aman, tab Pesan bisa cek contoh scam → Scam / Phishing, riwayat tersimpan, tidak ada tulisan "Mode Demo (tanpa server)". Kalau muncul Mode Demo, berarti app tidak bisa reach backend — cek baseUrl dan backend.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">6. Build APK release</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-4 text-zinc-800">
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">cd C:\Users\Azzabar\Projects\intelligent-phishing-scam-detection\mobile
+flutter build apk --release</pre>
+      <p>Hasilnya di:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">build\app\outputs\flutter-apk\app-release.apk</pre>
+      <p>Ukuran kira-kira 20–30 MB. Kalau mau APK lebih kecil per arsitektur HP:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">flutter build apk --release --split-per-abi</pre>
+      <p>Yang ini menghasilkan 3 file: <code>app-arm64-v8a-release.apk</code> (kebanyakan HP modern), <code>app-armeabi-v7a-release.apk</code>, <code>app-x86_64-release.apk</code>. Pakai arm64-v8a untuk HP kamu.</p>
+      <p><strong>Pasang di HP:</strong> copy APK ke HP (USB / WhatsApp / Drive), buka file APK di HP, izinkan "Install unknown apps" kalau diminta. APK ini debug/release biasa, bukan Play Store — tidak butuh signing keystore khusus untuk install langsung.</p>
+      <p class="text-sm text-zinc-600">Penting: APK ini tetap butuh backend jalan di laptop yang sama Wi-Fi-nya (atau server yang di-deploy) untuk hasil ML asli. Kalau backend mati, app masuk Mode Demo.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">7. Verifikasi Share Intent (Fase 2)</h2>
+    <div class="rounded-lg bg-white border border-zinc-200 p-6 space-y-3 text-zinc-800">
+      <p>Setelah <code>flutter create .</code>, folder <code>android/</code> sudah ada. Tambahkan ini di <code>android/app/src/main/AndroidManifest.xml</code>, di dalam <code>&lt;activity&gt;</code> utama:</p>
+      <pre class="bg-zinc-900 text-zinc-100 rounded-lg p-4 text-sm overflow-x-auto">&lt;intent-filter&gt;
+  &lt;action android:name="android.intent.action.SEND" /&gt;
+  &lt;category android:name="android.intent.category.DEFAULT" /&gt;
+  &lt;data android:mimeType="text/plain" /&gt;
+&lt;/intent-filter&gt;</pre>
+      <p>Lalu build ulang APK, pasang, dan tes: buka WhatsApp → tahan sebuah pesan → Bagikan → pilih aplikasi ini → teks harus masuk ke kolom input tab Pesan → tekan Periksa Pesan. <strong>Status di VM: belum terverifikasi di HP</strong> — langkah ini wajib kamu verifikasi sendiri di HP.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Checklist tes akhir (pakai ini buat demo / sidang)</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Tes</th>
+            <th class="px-4 py-2 font-medium">Input</th>
+            <th class="px-4 py-2 font-medium">Hasil yang diharapkan</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr><td class="px-4 py-3 font-medium">URL aman</td><td class="px-4 py-3">https://www.google.com</td><td class="px-4 py-3">Aman / Rendah, ~0,03</td></tr>
+          <tr><td class="px-4 py-3 font-medium">URL aman 2</td><td class="px-4 py-3">https://www.wikipedia.org</td><td class="px-4 py-3">Aman / Rendah, ~0,03</td></tr>
+          <tr><td class="px-4 py-3 font-medium">URL phishing sintetis</td><td class="px-4 py-3">http://192.168.1.1/login@bank-secure-update.com</td><td class="px-4 py-3">Waspada / Tinggi, ~0,655</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Pesan aman</td><td class="px-4 py-3">Halo, jadi bimbingan jam berapa besok?</td><td class="px-4 py-3">Aman / Rendah</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Pesan scam</td><td class="px-4 py-3">Selamat Anda menang hadiah Rp15 jt, bayar biaya klaim Rp200 rb</td><td class="px-4 py-3">Scam / Tinggi, ~0,99</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Pesan phishing</td><td class="px-4 py-3">Akun BRI Anda diblokir, verifikasi OTP di link ini</td><td class="px-4 py-3">Phishing / Berbahaya, ~0,99</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Share Intent</td><td class="px-4 py-3">Share dari WhatsApp</td><td class="px-4 py-3">Teks masuk ke kolom input</td></tr>
+          <tr><td class="px-4 py-3 font-medium">Riwayat</td><td class="px-4 py-3">Buka tab Riwayat</td><td class="px-4 py-3">Hasil tadi tersimpan, bisa dibuka ulang</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-semibold tracking-tight mb-4">Troubleshooting — kalau error</h2>
+    <div class="overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+      <table class="min-w-full divide-y divide-zinc-200 text-sm">
+        <thead class="bg-zinc-50">
+          <tr class="text-left text-zinc-600">
+            <th class="px-4 py-2 font-medium">Gejala</th>
+            <th class="px-4 py-2 font-medium">Penyebab paling mungkin</th>
+            <th class="px-4 py-2 font-medium">Perbaiki</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-100">
+          <tr><td class="px-4 py-3">flutter tidak dikenali</td><td class="px-4 py-3">PATH belum ke-set / terminal lama</td><td class="px-4 py-3">Tambah C:\src\flutter\bin ke PATH, buka terminal baru</td></tr>
+          <tr><td class="px-4 py-3">flutter doctor merah di Android toolchain</td><td class="px-4 py-3">Lisensi belum diterima / SDK belum lengkap</td><td class="px-4 py-3">flutter doctor --android-licenses, cek SDK Manager</td></tr>
+          <tr><td class="px-4 py-3">App muncul Mode Demo</td><td class="px-4 py-3">Backend mati / baseUrl salah</td><td class="px-4 py-3">Jalankan backend, cek /health di browser laptop, cek IP LAN</td></tr>
+          <tr><td class="px-4 py-3">HP tidak bisa connect ke backend</td><td class="px-4 py-3">Firewall / beda Wi-Fi / host 127.0.0.1</td><td class="px-4 py-3">Backend --host 0.0.0.0, allow port 8000 di firewall, satu Wi-Fi</td></tr>
+          <tr><td class="px-4 py-3">/health model_loaded false</td><td class="px-4 py-3">PHISHING_LOAD_MODEL=1 belum di-set</td><td class="px-4 py-3">Set env sebelum uvicorn, cek models/best_model.pkl ada</td></tr>
+          <tr><td class="px-4 py-3">flutter pub get gagal</td><td class="px-4 py-3">Internet / versi Flutter terlalu lama</td><td class="px-4 py-3">Cek internet, flutter upgrade, hapus pubspec.lock lalu pub get lagi</td></tr>
+          <tr><td class="px-4 py-3">Build APK gagal Gradle</td><td class="px-4 py-3">Java version / Gradle cache rusak</td><td class="px-4 py-3">flutter clean, hapus folder android/.gradle, build ulang</td></tr>
+          <tr><td class="px-4 py-3">Share Intent tidak muncul</td><td class="px-4 py-3">Intent-filter belum ditambah / APK lama</td><td class="px-4 py-3">Tambah intent-filter di AndroidManifest, build ulang APK</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rounded-xl bg-white border border-zinc-200 p-6 shadow-sm">
+    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-500">Catatan jujur buat sidang</h2>
+    <ul class="mt-3 space-y-2 text-zinc-800 text-sm">
+      <li>• Akurasi URL 97,69% berlaku untuk fitur UCI, bukan raw URL. 4 fitur masih 0.</li>
+      <li>• Akurasi pesan 96,55% berlaku untuk dataset kurasi 286 pesan Indonesia, bukan SMS asli. Bahasa gaul / singkatan bisa salah.</li>
+      <li>• Phishing di platform legit (vercel.app, pages.dev) rawan false negative — di tes live OpenPhish cuma 0,66 Waspada.</li>
+      <li>• APK ini butuh backend jalan. Kalau mau demo tanpa laptop, backend harus di-deploy dulu ke server (VPS / Railway / dll) — itu langkah terpisah, belum termasuk di panduan ini.</li>
+    </ul>
+  </section>
+
+  <footer class="pt-8 border-t border-zinc-200 text-xs text-zinc-500 flex justify-between">
+    <span>Generated 2026-12-08 · Intelligent Phishing &amp; Scam Detection System v1.2.0</span>
+    <span class="no-print">Save as PDF · Cmd-P / Ctrl-P</span>
+  </footer>
+
+</main>
+</body>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root { color-scheme: light; }
+  html { background: #fafafa; color: #18181b; }
+  body { font-family: ui-sans-serif, -apple-system, system-ui, sans-serif; background: #fafafa; color: #18181b; }
+  @media print {
+    body { background: white; }
+    .no-print { display: none; }
+    section, li, .rounded-xl, .rounded-lg, .rounded-full,
+    [class*="bg-"], [class*="border"] {
+      break-inside: avoid-page;
+      page-break-inside: avoid;
+      orphans: 3;
+      widows: 3;
+    }
+  }
+</style>
+</html>

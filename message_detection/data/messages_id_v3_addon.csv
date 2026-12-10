@@ -1,0 +1,48 @@
+text,label,pattern,source
+"Kode OTP BCA Anda adalah 317854. Jangan berikan kode ini kepada siapa pun.",aman,otp-legit-bca,kurasi-v3-addon
+"Kode verifikasi GoPay Anda 581042. Jangan berikan kode ini kepada siapa pun.",aman,otp-legit-gopay,kurasi-v3-addon
+"BRImo: Kode OTP Anda 826401. Berlaku 5 menit. Jangan berikan kepada siapa pun.",aman,otp-legit-brimo,kurasi-v3-addon
+"Mandiri: Kode verifikasi 192837 untuk transaksi Anda. Jangan berikan kode ini ke siapa pun.",aman,otp-legit-mandiri,kurasi-v3-addon
+"DANA: Kode OTP kamu 583920. Jangan bagikan kode ini ke siapa pun, termasuk pihak DANA.",aman,otp-legit-dana,kurasi-v3-addon
+"OVO: Kode verifikasi Anda 472918. Jangan berikan kepada siapa pun.",aman,otp-legit-ovo,kurasi-v3-addon
+"ShopeePay: Kode OTP Anda 918273. Jangan berikan kode ini kepada siapa pun.",aman,otp-legit-shopeepay,kurasi-v3-addon
+"Kode OTP Livin Mandiri 647382. Abaikan jika Anda tidak merasa melakukan transaksi.",aman,otp-legit-livin,kurasi-v3-addon
+"BCA: Kode OTP 738291 untuk login BCA mobile. Jangan berikan kode ini kepada siapa pun.",aman,otp-legit-bca-login,kurasi-v3-addon
+"Kode verifikasi WhatsApp Anda: 492-817. Jangan bagikan kode ini.",aman,otp-legit-whatsapp,kurasi-v3-addon
+"Kode OTP Tokopedia 572839. Jangan berikan kepada siapa pun, termasuk Tokopedia Care.",aman,otp-legit-tokopedia,kurasi-v3-addon
+"Kode verifikasi Telegram: 58392. Jangan berikan kode ini kepada siapa pun.",aman,otp-legit-telegram,kurasi-v3-addon
+"BSI: Kode OTP Anda 284719. Berlaku 3 menit. Jangan berikan ke siapa pun.",aman,otp-legit-bsi,kurasi-v3-addon
+"Kode OTP CIMB Niaga 927481 untuk verifikasi transaksi. Jangan berikan kepada siapa pun.",aman,otp-legit-cimb,kurasi-v3-addon
+"Kode verifikasi BNI 738492. Jangan berikan kode ini ke siapa pun termasuk petugas bank.",aman,otp-legit-bni,kurasi-v3-addon
+"Paket Anda dengan resi JNE 9876543210987 sudah sampai di tujuan dan diterima oleh Sari",aman,paket-legit-jne,kurasi-v3-addon
+"Paket J&T dengan nomor resi JP9876543210 telah diterima. Terima kasih telah menggunakan J&T Express",aman,paket-legit-jnt,kurasi-v3-addon
+"SiCepat: Paket Anda nomor resi 000123456789 sudah tiba di agen terdekat. Silakan ambil dengan menunjukkan KTP",aman,paket-legit-sicepat,kurasi-v3-addon
+"AnterAja: Paket Anda 1000987654321 sedang dalam perjalanan menuju alamat tujuan",aman,paket-legit-anteraja,kurasi-v3-addon
+"JNE: Paket dengan resi 882233445566 telah sampai di kota tujuan dan akan segera diantar kurir",aman,paket-legit-jne-antar,kurasi-v3-addon
+"Paket Ninja Xpress AWB NINJA1234567890 sudah diterima oleh Sari",aman,paket-legit-ninja,kurasi-v3-addon
+"J&T: Paket Anda JP1122334455 telah sampai di Drop Point Jakarta. Ambil sebelum pukul 21.00",aman,paket-legit-jnt-drop,kurasi-v3-addon
+"Shopee Express: Pesanan Anda SPXID0123456789 sudah sampai dan diterima. Terima kasih sudah berbelanja",aman,paket-legit-spx,kurasi-v3-addon
+"Pos Indonesia: Paket dengan nomor resi 11223344556677 telah tiba di kantor pos tujuan",aman,paket-legit-pos,kurasi-v3-addon
+"Paket Anda dari Tokopedia dengan resi 998877665544 sudah sampai. Beri penilaian untuk penjual ya",aman,paket-legit-tokopedia,kurasi-v3-addon
+"Lazada Express: Pesanan Anda LEX123456789 telah diterima oleh penerima",aman,paket-legit-lex,kurasi-v3-addon
+"JNE: Paket 778899001122 sedang diantar kurir menuju alamat Anda. Lacak di jne.co.id",aman,paket-legit-jne-lacak,kurasi-v3-addon
+"Nak ini papa, HP papa hilang, tolong kirim pulsa 100 ribu ke nomor ini ya",scam,papa-pulsa,kurasi-v3-addon
+"Nak ini bapak, HP bapak rusak, tolong isi pulsa 100 ribu ke nomor ini, bapak butuh segera",scam,bapak-pulsa,kurasi-v3-addon
+"Nak ini ayah, ayah lagi di luar kota, kirim uang 500 ribu ke rekening ini ya, penting",scam,ayah-uang,kurasi-v3-addon
+"Nak ini papa, papa butuh pulsa darurat 150 ribu, kirim ke nomor ini ya",scam,papa-pulsa-darurat,kurasi-v3-addon
+"Nak ini mama, HP mama rusak, tolong transfer 300 ribu ke nomor ini ya, mama butuh segera",scam,mama-transfer,kurasi-v3-addon
+"Nak ini om, HP om ketinggalan, tolong kirim pulsa 50 ribu ke nomor ini",scam,om-pulsa,kurasi-v3-addon
+"Nak ini kakak, tolong kirim pulsa 100 ribu ke nomor ini ya, kakak lagi butuh",scam,kakak-pulsa,kurasi-v3-addon
+"Nak ini papa, papa kecelakaan, kirim uang 1 juta ke rekening ini untuk biaya rumah sakit",scam,papa-kecelakaan,kurasi-v3-addon
+"Uang arisan bulan ini sudah aku kirim ke rekening kamu, tolong dicek ya",aman,transfer-arisan,kurasi-v3-addon
+"Transfer 500 ribu sudah masuk ke rekening kamu, cek ya",aman,transfer-masuk,kurasi-v3-addon
+"Uang titipan sudah aku transfer, total 150 ribu",aman,transfer-titipan,kurasi-v3-addon
+"Barusan transfer buat bayar kos bulan ini, sudah masuk belum?",aman,transfer-kos,kurasi-v3-addon
+"Aku transfer 100 ribu buat patungan hadiah, dicek ya",aman,transfer-patungan,kurasi-v3-addon
+"Uang makan siang sudah aku transfer, 75 ribu ya",aman,transfer-makan,kurasi-v3-addon
+"Anda mendapatkan bansos Rp750.000, klaim dengan kirim KTP dan nomor rekening ke 081298765432",scam,bansos-klaim-ktp,kurasi-v3-addon
+"Bansos Rp900.000 sudah cair untuk Anda, klik tautan berikut untuk mencairkan dana sebelum batas waktu habis",scam,bansos-klik-tautan,kurasi-v3-addon
+"Selamat! Anda mendapatkan BLT Rp1.500.000, klik link ini untuk mencairkan bantuan sebelum kuota habis",scam,blt-klik-link,kurasi-v3-addon
+"Penerima bansos PKH Rp1.200.000, segera verifikasi data Anda di tautan berikut agar dana cair",scam,bansos-pkh-verifikasi,kurasi-v3-addon
+"Dana bansos Rp500.000 menanti Anda, klik link dan isi data diri untuk pencairan",scam,bansos-isi-data,kurasi-v3-addon
+"Bantuan bansos tahap 3 sudah tersedia, klaim Rp800.000 melalui link berikut sebelum ditutup",scam,bansos-tahap3,kurasi-v3-addon

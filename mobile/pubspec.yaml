@@ -1,0 +1,36 @@
+name: phishing_detector
+description: "Intelligent Phishing & Scam Detection System — aplikasi keamanan digital berbasis Android (Flutter) dengan Machine Learning. Fase 1: URL Detection. Fase 2: Message Detection NLP Bahasa Indonesia."
+publish_to: 'none'
+version: 1.5.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  intl: ^0.20.3
+  shared_preferences: ^2.2.2
+  # Menerima teks dan media yang dibagikan dari aplikasi lain (Share Intent).
+  # Menggunakan API ReceiveSharingIntent.instance.getInitialMedia()
+  # dan getMediaStream().
+  receive_sharing_intent: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/metrics.json
+    - assets/models/url_model_v2.json
+    - assets/models/message_model_v2.json
+    - assets/models/url_model_v3.json
+    - assets/models/message_model_v3.json

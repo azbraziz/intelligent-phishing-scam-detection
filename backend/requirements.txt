@@ -1,0 +1,18 @@
+# Backend Phishing Detection API — requirements
+# Versi dipin mengikuti .venv proyek (lihat ../requirements-frozen.txt)
+# supaya sama persis dengan environment tempat model dilatih.
+fastapi==0.165.0
+uvicorn==0.55.0
+joblib==1.6.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+pydantic==2.14.4
+# --- v2: fetch konten + WHOIS + DNS (2026-12-02) ---
+requests==2.34.2
+beautifulsoup4==4.15.0
+python-whois==0.9.6
+dnspython==2.9.2
