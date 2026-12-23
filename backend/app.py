@@ -53,6 +53,7 @@ from pathlib import Path
 
 import joblib
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -97,6 +98,15 @@ app = FastAPI(
         "Indonesia, TF-IDF + LinearSVC terkalibrasi v3, 2.662 pesan)."
     ),
     version="1.3.0",
+)
+
+# Mengizinkan frontend Mobile Web mengakses backend dari browser.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["https://jolly-kheer-998188.netlify.app"],
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"],
 )
 
 _model = None
